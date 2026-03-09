@@ -1,1 +1,96 @@
-/* You can add global styles to this file, and also import other style files */
+body{
+font-family: Arial, Helvetica, sans-serif;
+background: #f4f6f9;
+margin:0;
+padding:0;
+}
+
+/* container */
+
+.container{
+width:80%;
+margin:50px auto;
+text-align:center;
+}
+
+/* title */
+
+.title{
+color:#333;
+margin-bottom:25px;
+}
+
+/* table */
+
+.people-table{
+width:100%;
+border-collapse:collapse;
+background:white;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+border-radius:8px;
+overflow:hidden;
+}
+
+/* header */
+
+.people-table thead{
+background:#2c3e50;
+color:white;
+}
+
+.people-table th{
+padding:15px;
+font-size:16px;
+}
+
+/* rows */
+
+.people-table td{
+padding:14px;
+border-bottom:1px solid #eee;
+}
+
+/* hover */
+
+.people-table tbody tr:hover{
+background:#f1f7ff;
+}
+
+/* buttons */
+
+.edit-btn{
+background:#3498db;
+color:white;
+border:none;
+padding:8px 14px;
+margin-right:6px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.delete-btn{
+background:#e74c3c;
+color:white;
+border:none;
+padding:8px 14px;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* hover effects */
+
+.edit-btn:hover{
+background:#2980b9;
+}
+
+.delete-btn:hover{
+background:#c0392b;
+}
+
+/* empty state */
+
+.no-data{
+padding:20px;
+color:#777;
+font-style:italic;
+}

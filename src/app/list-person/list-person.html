@@ -1,0 +1,50 @@
+<div class="container">
+
+  <h1 class="title">People Management</h1>
+
+  <table class="people-table">
+
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Gender</th>
+        <th>Mobile</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      @for (p of people; track p._id) {
+      <tr>
+        <td>{{ p.name }}</td>
+        <td>{{ p.age }}</td>
+        <td>{{ p.gender }}</td>
+        <td>{{ p.mobile }}</td>
+
+        <td>
+          <button class="edit-btn" [routerLink]="['/edit', p._id]">
+            Edit
+          </button>
+
+          <button class="delete-btn" [routerLink]="['/delete', p._id]">
+            Delete
+          </button>
+        </td>
+      </tr>
+      }
+
+      @if (people.length === 0) {
+      <tr>
+        <td colspan="5" class="no-data">
+          No people found
+        </td>
+      </tr>
+      }
+
+    </tbody>
+
+  </table>
+
+</div>
